@@ -4,7 +4,9 @@
 
 Адаптер: QLoRA, r=16, alpha=32. [Скачать адаптер](https://github.com/OverLordic/hw03-lora-tools/releases/download/v1.0/adapter.zip).
 
-[Задание и данные](https://github.com/Dustin-RS/LLM_MIPT/tree/mipt_26f/homeworks/hw03_lora_tools) · [Colab](https://colab.research.google.com/drive/1IaiXQuyXVLvxSMrQo1wBVNoktw5T5arj) · [Kaggle](https://www.kaggle.com/code/alexkrahmal/mipt-hw03-final-inference?scriptVersionId=386597483)
+Задание и данные - https://github.com/Dustin-RS/LLM_MIPT/tree/mipt_26f/homeworks/hw03_lora_tools
+Colab - https://colab.research.google.com/drive/1IaiXQuyXVLvxSMrQo1wBVNoktw5T5arj
+Kaggle - https://www.kaggle.com/code/alexkrahmal/mipt-hw03-final-inference?scriptVersionId=386597483
 
 ## Установка
 
